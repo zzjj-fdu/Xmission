@@ -1,0 +1,20 @@
+.xm-completed { margin-top: 18px; border-top: 1px solid; padding-top: 8px; font-size: 12px; }
+.xm-completed-disclosure { display: flex; width: 100%; align-items: center; gap: 8px; border: 0; background: transparent; font: inherit; text-align: left; padding: 10px 4px; cursor: pointer; }
+.xm-completed-disclosure strong { font-size: 13px; font-weight: 600; }
+.xm-completed-disclosure > :last-child { margin-left: auto; }
+.xm-completed-filters, .xm-completed-management { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 8px 2px; }
+.xm-completed-filters input { flex: 1 1 180px; min-width: 120px; }
+.xm-completed-filters select { flex: 0 1 140px; max-width: 100%; }
+.xm-completed-management { border-bottom: 1px solid; font-size: 12px; }
+.xm-completed-management label { display: inline-flex; gap: 5px; align-items: center; cursor: pointer; }
+.xm-completed-management select { max-width: 130px; }
+.xm-completed input[type=checkbox] { width: 15px; height: 15px; flex-shrink: 0; cursor: pointer; }
+.xm-completed-row { display: flex; align-items: flex-start; gap: 3px; }
+.xm-completed-row > input { margin: 14px 3px 0; }
+.xm-completed-row > div { flex: 1; min-width: 0; }
+.xm-completed-notice { margin: 8px 2px; line-height: 1.7; overflow-wrap: anywhere; }
+.xm-completed-count { margin: 10px 2px 2px; font-size: 12px; }
+.xm-completed .xm-task-quick-action { min-width: 28px; min-height: 30px; }
+.xm-completed .xm-task-quick-action > span { display: none; }
+.xm-completed .xm-task-summary:focus-visible, .xm-completed-disclosure:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
+@media (max-width: 600px) { .xm-completed-management { gap: 6px; } .xm-completed-filters select { flex: 1 1 120px; } }

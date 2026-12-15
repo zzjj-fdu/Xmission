@@ -1,0 +1,6 @@
+{
+  "identifier": "reading-size",
+  "description": "Apply the user's reading size to the main and task windows.",
+  "windows": ["main", "widget"],
+  "permissions": ["core:webview:allow-set-webview-zoom"]
+}

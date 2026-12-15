@@ -1,0 +1,59 @@
+.original-fudan .campus-fields,
+.original-fudan .campus-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-block: 12px;
+}
+
+.original-fudan label {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.original-fudan select {
+  min-width: 0;
+  max-width: 100%;
+  padding: 7px;
+  color: var(--xm-theme-text, CanvasText);
+  background: var(--xm-theme-panel, Canvas);
+  border: 1px solid currentColor;
+  font: inherit;
+}
+
+.campus-connection-panel h3 {
+  margin: 0 0 12px;
+  color: var(--xm-theme-accent);
+  font-size: 12px;
+}
+
+.campus-connection-panel p {
+  margin: 0 0 8px;
+  color: var(--xm-theme-textMuted);
+  overflow-wrap: anywhere;
+}
+
+.campus-connection-panel [role="alert"] {
+  color: var(--xm-theme-danger);
+}
+
+.original-fudan .campus-settings-actions {
+  gap: 8px;
+}
+
+.campus-settings-actions > label {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+.campus-settings-actions select {
+  width: auto;
+}
+
+.original-fudan :is(button, select, input):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}

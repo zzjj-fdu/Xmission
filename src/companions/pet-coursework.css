@@ -1,0 +1,35 @@
+.xm-pet-coursework.xm-pet-menu{height:100dvh;min-height:0;border:0;border-radius:0;box-shadow:none;background:var(--pet-paper);color:var(--pet-text);font-size:14px;line-height:1.55;overflow:hidden}
+.xm-coursework-header,.xm-coursework-footer{flex-shrink:0;padding:14px 20px;display:flex;align-items:center;gap:10px;background:var(--pet-paper)}
+.xm-coursework-header{justify-content:space-between;border-bottom:1px solid var(--pet-edge)}
+.xm-coursework-header h1{margin:0;font-size:20px;font-weight:650;line-height:1.3}
+.xm-coursework-body{min-height:0;overflow:auto;flex:1;padding:20px;scrollbar-gutter:stable}
+.xm-pet-coursework button{font:inherit;cursor:pointer;color:inherit;background:var(--pet-soft);border:1px solid var(--pet-edge);border-radius:6px;padding:7px 11px}
+.xm-pet-coursework button:disabled{opacity:.48;cursor:default}
+.xm-pet-coursework :is(button,input,summary):focus-visible{outline:2px solid var(--pet-accent);outline-offset:2px}
+.xm-pet-coursework :is(.xm-coursework-link,.xm-coursework-close){background:none;border:0;color:var(--pet-text);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.xm-coursework-header .xm-coursework-close{font-size:20px;text-decoration:none;line-height:1;padding:5px 8px;color:var(--pet-muted)}
+.xm-coursework-file{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:11px;align-items:center;padding:11px;background:var(--pet-soft);border:1px solid var(--pet-edge);border-radius:8px}
+.xm-coursework-file-mark{min-width:35px;place-self:stretch;display:grid;place-items:center;padding:3px;font-size:12px;font-weight:700;border:1px solid var(--pet-edge);background:var(--pet-paper);border-radius:4px}
+.xm-coursework-file strong,.xm-coursework-target strong{display:block;overflow-wrap:anywhere}
+.xm-pet-coursework small{display:block;color:var(--pet-muted);font-size:12px;overflow-wrap:anywhere}
+.xm-coursework-destination{margin-top:19px}
+.xm-coursework-section-title{display:flex;align-items:center;justify-content:space-between;margin-bottom:5px}
+.xm-coursework-section-title h2{font-size:14px;margin:0;color:var(--pet-muted);font-weight:600}
+.xm-coursework-target{padding:10px 0;border-bottom:1px solid var(--pet-edge)}
+.xm-coursework-target strong{font-size:17px}
+.xm-coursework-chooser input{width:100%;box-sizing:border-box;border:1px solid var(--pet-edge);background:var(--pet-paper);color:inherit;font:inherit;padding:8px 9px;border-radius:5px}
+.xm-coursework-chooser ul{list-style:none;padding:0;margin:6px 0;max-height:186px;overflow:auto}
+.xm-coursework-chooser li{border-bottom:1px solid var(--pet-edge)}
+.xm-coursework-chooser li button{display:block;width:100%;text-align:left;border:0;background:none;padding:7px 5px}
+.xm-coursework-chooser li button:hover{background:var(--pet-soft)}
+.xm-coursework-agent{font-size:12px;margin-top:9px;color:var(--pet-muted)}
+.xm-coursework-agent summary{cursor:pointer;width:max-content}
+.xm-coursework-footer{border-top:1px solid var(--pet-edge);align-items:stretch;flex-direction:column}
+.xm-coursework-footer>div{display:flex;justify-content:flex-end;gap:8px}
+.xm-pet-coursework label{display:flex;gap:7px;align-items:center}
+.xm-pet-coursework .xm-coursework-submit{background:var(--pet-accent);color:var(--pet-paper);font-weight:700}
+.xm-coursework-empty{padding:32px 0;text-align:center}
+.xm-coursework-empty strong{display:block;font-size:17px}
+.xm-pet-coursework [role=alert]{overflow-wrap:anywhere}
+.xm-pet-coursework .xm-coursework-note{display:grid;gap:5px;margin-top:16px}.xm-coursework-note span{display:flex;align-items:baseline;gap:8px}.xm-coursework-note textarea{box-sizing:border-box;width:100%;resize:vertical;min-height:62px;border:1px solid var(--pet-edge);background:var(--pet-paper);color:inherit;font:inherit;border-radius:5px;padding:7px 9px}
+.xm-pet-coursework:is(.theme-pixel-jrpg,.theme-stardew-valley) :is(button,input,.xm-coursework-file,.xm-coursework-file-mark){border-radius:0}

@@ -1,0 +1,18 @@
+.xm-model-guide {
+  box-sizing: border-box;
+  width: min(30rem, calc(100vw - 2rem));
+  max-height: calc(100vh - 3rem);
+  margin: auto;
+  padding: clamp(1.1rem, 4vw, 1.75rem);
+  border: 2px solid;
+  font-size: 1rem;
+  line-height: 1.65;
+  overflow: auto;
+}
+.xm-model-guide::backdrop { background: rgb(15 15 20 / 62%); }
+.xm-model-guide h2 { margin: 0 0 .75rem; font-size: 1.35rem; }
+.xm-model-guide ol { padding-inline-start: 1.5rem; }
+.xm-model-guide li + li { margin-block-start: .7rem; }
+.xm-model-guide-actions, .xm-model-guide-heading { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem; }
+.xm-model-guide-actions { justify-content: flex-end; }
+.xm-model-guide-heading { justify-content: space-between; }
